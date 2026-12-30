@@ -47,7 +47,7 @@
     }
   },
   "devDependencies": {
-    "@babel/core": "^7.24.6",
+    "@babel/core": "^8.1.9",
     "@babel/preset-env": "^7.24.6",
     "@babel/preset-typescript": "^7.24.6",
     "@babel/runtime": "^7.24.6",
